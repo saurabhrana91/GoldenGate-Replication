@@ -1,0 +1,80 @@
+
+***********************************************************************
+                 Oracle GoldenGate Delivery for Oracle
+    Version 19.1.0.0.4 OGGCORE_19.1.0.0.0_PLATFORMS_191017.1054_FBO
+      Windows x64 (optimized), Oracle 19c on Oct 19 2019 22:51:34
+ 
+Copyright (C) 1995, 2019, Oracle and/or its affiliates. All rights reserved.
+
+                    Starting at 2026-04-09 10:39:35
+***********************************************************************
+
+Operating System Version:
+Microsoft Windows 10, on x64
+Version 10.0 (Build 26100)
+
+Process id: 19420
+
+Description: 
+
+2026-04-09 10:39:35  WARNING OGG-02904  Replication of PARTIAL XML containing NCHAR/NVARCHAR/NCLOB data may cause divergence.
+
+***********************************************************************
+**            Running with the following parameters                  **
+***********************************************************************
+
+2026-04-09 10:39:35  INFO    OGG-03059  Operating system character set identified as windows-1252.
+
+2026-04-09 10:39:35  INFO    OGG-02695  ANSI SQL parameter syntax is used for parameter parsing.
+REPLICAT REP1
+USERID C##GGADMIN@PDBGG, PASSWORD ***
+
+2026-04-09 10:39:36  INFO    OGG-02679  The Replicat process logged on to database PDBGG and can only apply to that database.
+ASSUMETARGETDEFS
+MAP PDBGG.SRC1.EMP, TARGET PDBGG.TGT1.EMP;
+
+2026-04-09 10:39:36  INFO    OGG-06451  Triggers will be suppressed by default.
+
+2026-04-09 10:39:36  INFO    OGG-01815  Virtual Memory Facilities for: COM
+    anon alloc: MapViewOfFile  anon free: UnmapViewOfFile
+    file alloc: MapViewOfFile  file free: UnmapViewOfFile
+    target directories:
+    D:\Oracle\OGG19c\dirtmp.
+
+2026-04-09 10:39:36  INFO    OGG-25340  
+Database Version:
+Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production.
+
+2026-04-09 10:39:36  INFO    OGG-25341  
+Database Language and Character Set:
+NLS_LANGUAGE     = "AMERICAN" 
+NLS_TERRITORY    = "AMERICA" 
+NLS_CHARACTERSET = "AL32UTF8".
+
+2026-04-09 10:39:36  INFO    OGG-06604  Database PDBGG.LOCALDOMAIN CPU info: CPU Count 12, CPU Core Count 10, CPU Socket Count 1.
+
+***********************************************************************
+**                     Run Time Messages                             **
+***********************************************************************
+
+
+2026-04-09 10:39:37  INFO    OGG-02243  Opened trail file D:\Oracle\OGG19c\dirdat\aa000000019 at 2026-04-09 10:39:37.080000.
+
+2026-04-09 10:39:37  WARNING OGG-02760  ASSUMETARGETDEFS is ignored because trail file D:\Oracle\OGG19c\dirdat\aa000000019 contains table definitions.
+
+2026-04-09 10:39:37  INFO    OGG-03506  The source database character set, as determined from the trail file, is UTF-8.
+
+2026-04-09 10:39:37  INFO    OGG-02232  Switching to next trail file D:\Oracle\OGG19c\dirdat\aa000000020 at 2026-04-09 10:39:37.085000 due to EOF. with current RBA 13,752.
+
+2026-04-09 10:39:37  INFO    OGG-04048  Processed graceful restart record at seq 20 rba 1,264.
+
+2026-04-09 10:47:08  INFO    OGG-06505  MAP resolved (entry PDBGG.SRC1.EMP): MAP "PDBGG"."SRC1"."EMP", TARGET PDBGG.TGT1.EMP.
+
+2026-04-09 10:47:13  INFO    OGG-02756  The definition for table PDBGG.SRC1.EMP is obtained from the trail file.
+
+2026-04-09 10:47:13  INFO    OGG-06511  Using following columns in default map by name: EMPNO, ENAME, SAL.
+
+2026-04-09 10:47:13  INFO    OGG-06510  Using the following key columns for target table PDBGG.TGT1.EMP: EMPNO.
+
+
+2026-04-09 10:51:35  INFO    OGG-01085  replicat received window closed event.

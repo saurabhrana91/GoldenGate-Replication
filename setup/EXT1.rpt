@@ -1,0 +1,109 @@
+
+***********************************************************************
+                 Oracle GoldenGate Capture for Oracle
+    Version 19.1.0.0.4 OGGCORE_19.1.0.0.0_PLATFORMS_191017.1054_FBO
+      Windows x64 (optimized), Oracle 19c on Oct 19 2019 22:41:23
+ 
+Copyright (C) 1995, 2019, Oracle and/or its affiliates. All rights reserved.
+
+                    Starting at 2026-04-09 10:39:20
+***********************************************************************
+
+Operating System Version:
+Microsoft Windows 10, on x64
+Version 10.0 (Build 26100)
+
+Process id: 23024
+
+Description: 
+
+***********************************************************************
+**            Running with the following parameters                  **
+***********************************************************************
+
+2026-04-09 10:39:20  INFO    OGG-03059  Operating system character set identified as windows-1252.
+
+2026-04-09 10:39:20  INFO    OGG-02695  ANSI SQL parameter syntax is used for parameter parsing.
+
+2026-04-09 10:39:20  INFO    OGG-01360  EXTRACT is running in Integrated mode.
+EXTRACT EXT1
+USERID C##GGADMIN@GGDB, PASSWORD ***
+EXTTRAIL D:\Oracle\OGG19c\dirdat\aa
+TABLE PDBGG.SRC1.EMP;
+
+2026-04-09 10:39:21  INFO    OGG-01815  Virtual Memory Facilities for: BR
+    anon alloc: MapViewOfFile  anon free: UnmapViewOfFile
+    file alloc: MapViewOfFile  file free: UnmapViewOfFile
+    target directories:
+    D:\Oracle\OGG19c\BR\EXT1.
+
+Bounded Recovery Parameter:
+BRINTERVAL = 4HOURS
+BRDIR      = D:\Oracle\OGG19c\
+
+2026-04-09 10:39:21  INFO    OGG-01851  filecaching started: thread ID: 2680807406480.
+
+2026-04-09 10:39:21  INFO    OGG-01815  Virtual Memory Facilities for: COM
+    anon alloc: MapViewOfFile  anon free: UnmapViewOfFile
+    file alloc: MapViewOfFile  file free: UnmapViewOfFile
+    target directories:
+    D:\Oracle\OGG19c\dirtmp.
+
+2026-04-09 10:39:21  WARNING OGG-01842  CACHESIZE PER DYNAMIC DETERMINATION (2G) LESS THAN RECOMMENDED: 64G (64bit system)
+vm found: 2.79G
+Check swap space. Recommended swap/extract: 128G (64bit system).
+
+2026-04-09 10:39:21  INFO    OGG-25340  
+Database Version:
+Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production.
+
+2026-04-09 10:39:21  INFO    OGG-25341  
+Database Language and Character Set:
+NLS_LANGUAGE     = "AMERICAN" 
+NLS_TERRITORY    = "AMERICA" 
+NLS_CHARACTERSET = "AL32UTF8".
+
+2026-04-09 10:39:22  INFO    OGG-06604  Database GGDB.LOCALDOMAIN CPU info: CPU Count 12, CPU Core Count 10, CPU Socket Count 1.
+
+2026-04-09 10:39:22  INFO    OGG-06618  Database GGDB.LOCALDOMAIN Platform: Microsoft Windows x86 64-bit.
+
+2026-04-09 10:39:23  INFO    OGG-02248  Logmining server DDL filtering enabled.
+
+2026-04-09 10:39:24  INFO    OGG-02339  Integrated capture successfully attached to logmining server OGG$CAP_EXT1 using 60 second streaming duration.
+
+2026-04-09 10:39:24  INFO    OGG-02089  Source redo compatibility version is: 19.0.0.
+
+2026-04-09 10:39:24  INFO    OGG-02086  Integrated Dictionary will be used.
+
+2026-04-09 10:39:24  WARNING OGG-02905  Replication of OID column in object tables may diverge.
+
+2026-04-09 10:39:24  INFO    OGG-02776  Native data capture is enabled for Oracle NUMBER data type.
+
+2026-04-09 10:39:24  INFO    OGG-01971  The previous message, 'INFO OGG-02776', repeated 1 times.
+
+2026-04-09 10:39:24  INFO    OGG-01055  Recovery initialization completed for target file D:\Oracle\OGG19c\dirdat\aa000000019, at RBA 13752.
+
+2026-04-09 10:39:24  INFO    OGG-01478  Output file D:\Oracle\OGG19c\dirdat\aa is using format RELEASE 19.1.
+
+2026-04-09 10:39:24  INFO    OGG-02776  Native data capture is enabled for Oracle NUMBER data type.
+
+2026-04-09 10:39:24  INFO    OGG-01026  Rolling over remote file D:\Oracle\OGG19c\dirdat\aa000000019.
+
+2026-04-09 10:39:24  INFO    OGG-01053  Recovery completed for target file D:\Oracle\OGG19c\dirdat\aa000000020, at RBA 1323.
+
+2026-04-09 10:39:24  INFO    OGG-01057  Recovery completed for all targets.
+
+***********************************************************************
+**                     Run Time Messages                             **
+***********************************************************************
+
+
+2026-04-09 10:47:06  INFO    OGG-06507  MAP (TABLE) resolved (entry PDBGG.SRC1.EMP): TABLE "PDBGG"."SRC1"."EMP".
+
+2026-04-09 10:47:06  INFO    OGG-06509  Using the following key columns for source table PDBGG.SRC1.EMP: EMPNO.
+
+2026-04-09 10:47:07  INFO    OGG-06507  MAP (TABLE) resolved (entry PDBGG.SRC1.EMP): TABLE "PDBGG"."SRC1"."EMP".
+
+2026-04-09 10:47:07  INFO    OGG-06509  Using the following key columns for source table PDBGG.SRC1.EMP: EMPNO.
+
+2026-04-09 10:51:39  INFO    OGG-01085  extract received window closed event.

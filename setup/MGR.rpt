@@ -1,0 +1,48 @@
+
+***********************************************************************
+                 Oracle GoldenGate Manager for Oracle
+      Version 19.1.0.0.4 OGGCORE_19.1.0.0.0_PLATFORMS_191017.1054
+      Windows x64 (optimized), Oracle 19c on Oct 17 2019 19:15:58
+ 
+Copyright (C) 1995, 2019, Oracle and/or its affiliates. All rights reserved.
+
+                    Starting at 2026-04-09 10:39:08
+***********************************************************************
+
+Operating System Version:
+Microsoft Windows 10, on x64
+Version 10.0 (Build 26100)
+
+Process id: 21900
+
+Parameters...
+
+PORT 7809
+
+
+***********************************************************************
+**                     Run Time Messages                             **
+***********************************************************************
+
+
+2026-04-09 10:39:08  WARNING OGG-01877  Missing explicit accessrule for server collector.
+
+2026-04-09 10:39:08  INFO    OGG-00983  Manager started (port 7809).
+
+2026-04-09 10:39:19  INFO    OGG-00963  Command received from GGSCI on host [FE80::B47F:A272:756D:B97C]:59607 (START EXTRACT EXT1 ).
+
+2026-04-09 10:39:20  INFO    OGG-00975  EXTRACT EXT1 starting.
+
+2026-04-09 10:39:35  INFO    OGG-00963  Command received from GGSCI on host [FE80::B47F:A272:756D:B97C]:59616 (START REPLICAT REP1 ).
+
+2026-04-09 10:39:35  INFO    OGG-00975  REPLICAT REP1 starting.
+
+2026-04-09 10:40:04  INFO    OGG-00963  Command received from GGSCI on host [FE80::B47F:A272:756D:B97C]:59626 (START REPLICAT REP2 ).
+
+2026-04-09 10:40:05  INFO    OGG-00975  REPLICAT REP2 starting.
+
+2026-04-09 10:40:11  INFO    OGG-00963  Command received from GGSCI on host [FE80::B47F:A272:756D:B97C]:59628 (START REPLICAT REP3 ).
+
+2026-04-09 10:40:11  INFO    OGG-00975  REPLICAT REP3 starting.
+
+2026-04-09 10:51:29  INFO    OGG-01085  mgr received window closed event.
